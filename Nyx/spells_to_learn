@@ -12,27 +12,30 @@ Dawn -> Grimoire of stolen Secrets -> DC
 Little Death (grimoire or Spelleater - not yet decided)
 Holy weapon -> Spelleater Tome, Familiar
 
+Grimoire of Stolen Secrets – Nyx (4 / 5 slots)
+Spell	Level	Why here?
+Holy Nova	4	Panic button: group healing plus AoE radiant damage. Own spell DC matters for the CON save.
+Dawn	5	Area denial and repeated CON saves. Own spell DC is especially valuable.
+Glimpse the Wyrd	2	Manipulates d20 tests. Runs on Nyx's low-level slots, so the level 5 slot stays untouched.
+Elminster's Elusion	2	Magical defense. No DC dependency, but runs on low-level slots.
+Slot 5	-	Open
 
-. Grimoire of Stolen Secrets – Nyx
-4 / 5 Plätze belegt
-Zauber	Level	Warum hier?
-Holy Nova	4	AoE-Radiant-Schaden und Gruppenheilung. Eigene Spell DC ist für den CON Save wichtig.
-Dawn	5	AoE-Kontrolle, Area Denial und wiederholte CON Saves. Eigene Spell DC besonders wertvoll.
-Glimpse the Wyrd	2	Manipuliert d20-Tests. Nyx hat eigene Level-2-Slots, daher keine Tome-Charges nötig.
-Elminster's Elusion	2	Magische Defensive. Keine DC-Abhängigkeit, aber Nyx hat Level-2-Slots zur Verfügung.
-Platz 5	–	Noch offen
 
-Spelleater Tome: Nyx
 
-Divine Shield	4	Bereits vorhanden. Reaktive Schadensimmunität, unabhängig von Spell DC.
-Beseech the Norns	4	Natural 20, Wiederbelebung oder Advantage auf Saves. Keine DC erforderlich.
-Little Death	5	Einmal pro Quest als Ghost agieren. Hohe strategische Wirkung rechtfertigt die fünf Charges.
-Orro's Mark of Fate	3	Reaktion auf misslungenen Save, Übertragung des Effekts auf einen Gegner. Keine eigene DC erforderlich.
-Platz 5–7	–	Offen
+Spelleater Tome – Nyx
+Spell	Level	Why here?
+Divine Shield	4	Reactive damage immunity, independent of spell DC.
+Beseech the Norns	4	Natural 20, resurrection or advantage on saves. No DC required.
+Orro's Mark of Fate	3	Reaction to a failed save, transfers the effect to an enemy. No own DC required.
+Little Death	5	Self-only, no DC. Paid with Tome charges so Nyx's single level 5 slot stays free for Dawn or Holy Nova.
+Regrow	5?	Situational, no DC. Tome keeps the level 5 slot free. Level to be confirmed.
+Slots 6-7	-	Open
+
 
 Spelleater Tome – Familiar
-
-Holy Weapon	5	Familiar bufft Nyx, hält selbst Konzentration und spart Nyx einen Level-5-Slot.
-Mass Cure Wounds	5	Zusätzliche Heilkapazität ohne Nyx' eigene Ressourcen zu beanspruchen.
-Invoke the Amaranthine	?	Noch nicht abschließend bewertet.
-Platz 4–7	–	Offen
+Spell	Level	Why here?
+Holy Weapon	5	Familiar buffs Nyx and holds concentration itself, saving Nyx a level 5 slot.
+Mass Cure Wounds	5	Second group heal without using Nyx's resources.
+Invoke the Amaranthine	3	Two recorded d20 results to swap into any roll. 10 minute cast, so cast it ahead of time.
+Death Ward	4	Touch buff on Nyx, 8 hours, no concentration.
+Slots 5-7	-	Open
